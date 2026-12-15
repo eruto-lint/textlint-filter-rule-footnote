@@ -51,7 +51,7 @@ To ignore `textlint-rule-no-doubled-joshi` in footnotes:
 
 ## Recommended Combination
 
-It is highly recommended to use this rule together with [textlint-rule-footnote-dearu-desumasu](https://github.com/erutobusiness/textlint-rule-footnote-dearu-desumasu).
+It is highly recommended to use this rule together with [textlint-rule-footnote-dearu-desumasu](https://github.com/eruto-lint/textlint-rule-footnote-dearu-desumasu).
 
 This combination allows you to:
 1.  Ignore global rules (like main text style) inside footnotes using this filter rule.
@@ -63,7 +63,7 @@ Contributions are welcome!
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/erutobusiness/textlint-filter-rule-footnote.git
+    git clone https://github.com/eruto-lint/textlint-filter-rule-footnote.git
     cd textlint-filter-rule-footnote
     ```
 2.  Install dependencies:
